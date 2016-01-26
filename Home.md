@@ -4,6 +4,7 @@ Welcome to the IrtrusBot2 wiki!
 IrtrusBot is the base for an IRC Bot or IRC Client, it supplies easy connection control and IRC Command processing capability, but it's behavior is defined solely by plugins - that is, it starts and then listens for data and instructions from plugins only.
 
 By default the base program only does several things:
+
 1. Loads plugins into the bot and enables them to receive Event messages
 2. Sends a standard "Starting" event message (BOT_START)
 3. If a connection is open, processes any incoming commands to events. (COMMAND)
@@ -14,6 +15,7 @@ An IrtrusBot plugin is a Java program built specifically to handle event message
 
 # How does one write a plugin?
 You can get started writing plugins for IrtrusBot by doing some small things:
+
 1. Download the newest IrtrusBot.jar file from the respository and add it as a library to your project.
 2. Import irtrusbot.* classes (or as needed).
 3. Make sure your main class Extends IrcPlugin.
