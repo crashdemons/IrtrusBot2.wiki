@@ -14,6 +14,8 @@ By default the base program only does several things:
 # What is a plugin?
 An IrtrusBot plugin is a Java program built specifically to handle event messages supplied by the Bot, and which can control aspects of the bot's connection and behavior.
 
+Generally, to use a plugin, there should be a directory named 'plugins' along with your IrtusBot.jar program - plugins you want to be loaded when IrtrusBot starts should be placed in that directory.
+
 # How does one write a plugin?
 You can get started writing plugins for IrtrusBot by doing some small things:
 
