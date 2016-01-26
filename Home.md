@@ -3,6 +3,7 @@ Welcome to the IrtrusBot2 wiki!
 # What is IrtrusBot
 IrtrusBot is the base for an IRC Bot or IRC Client, it supplies easy connection control and IRC Command processing capability, but it's behavior is defined solely by plugins - that is, it starts and then listens for data and instructions from plugins only.
 
+
 By default the base program only does several things:
 
 1. Loads plugins into the bot and enables them to receive Event messages
@@ -20,9 +21,15 @@ You can get started writing plugins for IrtrusBot by doing some small things:
 2. Import irtrusbot.* classes (or as needed).
 3. Make sure your main class Extends IrcPlugin.
 4. Override the handleEvents method and perform actions based on the events received.
+
 NOTE:  Your main class must be set as your Main-Class in the manifest file of your JAR
+
 NOTE:  IrcPlugin supplies a blank main() method so that you can use your plugin class as the entry-point without writing one.  The method is unused by the bot itself.
 
 #Are there any existing plugins/examples to make life easier?
-Several plugins are in development at this time including Plugin_AutoLogin (performs automatic IRC login and channel joining), and Plugin_UserCommands (which will allow better organization and use of IRC Bot commands from channels and private messages).
+Several plugins are in development at this time including:
+
+Plugin_AutoLogin (performs automatic IRC login and channel joining), and 
+
+Plugin_UserCommands (which will allow better organization and use of IRC Bot commands from channels and private messages).
 
