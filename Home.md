@@ -7,7 +7,7 @@ IrtrusBot is the base for an IRC Bot or IRC Client, it supplies easy connection 
 By default the base program only does several things:
 
 1. Loads plugins into the bot and enables them to receive Event messages
-2. Sends a standard "Starting" event message (BOT_START)
+2. Sends a standard "Starting" event message (BOT_START) to all plugins
 3. If a connection is open, processes any incoming commands to events. (COMMAND)
 4. When the bot is told to Quit, it stops processing and sends a standard "Stopping" message (BOT_STOP)
 
@@ -31,7 +31,7 @@ NOTE:  IrcPlugin supplies a blank main() method so that you can use your plugin 
 #Are there any existing plugins/examples to make life easier?
 Several plugins are in development at this time including:
 
-Plugin_AutoLogin (performs automatic IRC login and channel joining)
+Plugin_AutoLogin (performs automatic IRC login and channel joining), through this is a more complicated plugin.
 
 
 
