@@ -10,7 +10,11 @@ Whenever an event is received by the Plugin Manager, it sends it to each plugin 
 If a COMMAND event (see Events) sent by a plugin is not blocked by any other plugin, the corresponding IRC protocol command will be sent to the connected IRC Server.
 
 ## Major parts
-The major parts of the bot are the plugin itself (IrcPlugin), the Plugin Manager (IrcPluginManager), the Bot process (IrcBot) and the session (IrcSession)
+The major parts of the bot are
+ * the plugin itself (IrcPlugin),
+ * the Plugin Manager (IrcPluginManager) which controls plugins and dispatches events,
+ * the Bot process (IrcBot) which maintains program states, runs the manager and creates/handles events regarding state or in interaction with the session.
+ * and the session (IrcSession) which contains connection and account information/operations.
 
 From a plugin, you are able to access the 'session', 'bot', and 'manager' through properties of your plugin.
 
