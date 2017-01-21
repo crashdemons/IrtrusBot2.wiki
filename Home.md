@@ -31,7 +31,7 @@ NOTE:  IrcPlugin supplies a blank main() method so that you can use your plugin 
 #Are there any existing plugins/examples to make life easier?
 Several plugins are in development at this time including:
 
-Plugin_AutoLogin (performs automatic IRC login and channel joining), and 
+Plugin_AutoLogin (performs automatic IRC login and channel joining)
 
-Plugin_UserCommands (which will allow better organization and use of IRC Bot commands from channels and private messages).
+
 
