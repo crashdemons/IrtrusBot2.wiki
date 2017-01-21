@@ -35,6 +35,11 @@ Using the directions in previous guide pages you should have a plugin skeleton w
 		}
 		
 	}
+
+It's important to note here that your main() method is not used by IrtrusBot, however your constructor should contain some very important information:  You should define your plugin's name, version, and description strings as well as any default settings you want to use (See Configuration Settings for more information)
+
+You should also override the 'handleEvent' method of IrcPlugin which will allow you to receive messages in the form of event notifications. (IrcEvent objects).
+
 # Receiving Chat messages
 Like other events, chat messages can be captured for you to process through the handleEvent(...) function in the form of an 'event' object.
 For a chat message, there will be two separate events received: an event of type COMMAND containing the IRC Command which was not further processed, and an event of type CHAT which provides an IRC Message object with simpler to use information.  We will only be looking at the CHAT event in this example.
