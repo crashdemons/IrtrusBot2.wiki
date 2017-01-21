@@ -1,4 +1,4 @@
-On this page we will discuss how to automatically respond to incoming chat messages (PRIVMSGs) in a plugin as an example of handling CHAT events.
+On this page we will discuss how to make a simple plugin.  In this example, we will make a plugin to automatically respond to incoming chat messages (PRIVMSGs) in a plugin as an example of handling CHAT events.
 
 
 
