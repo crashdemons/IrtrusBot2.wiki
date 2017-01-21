@@ -64,7 +64,10 @@ We can do this with the following line
 					}
 
 Once you've captured the message you like, you can move on to creating a reply.
-# Creating a reply to an IrcMessage (Chat Message)
+You can do this yourself as described below, or use a newer method of IrcBot that will do this for you (skip to 'using our reply method')
+
+
+# Creating a reply to an IrcMessage (Chat Message) (optional)
 Firstly, to be able to send anything, you will have to use an 'event' object to notify the bot and other plugins, just like the bot notifies you.  Second, you will want to make sure you send an IRC Command so that your reply can be sent and understood by the server. (NOTE: At this current time, IrtrusBot will not handle outgoing CHAT events, only COMMANDs)
 
 So, to ease this, let's make an easy to reuse method in your plugin class called 'postReply' with a few parameters: the message you're replying to, your reply in text, and whether you'd like to reply directly to the user by Private Message or in the same channel.
@@ -93,6 +96,9 @@ Inside the case mentioned earlier, we can use our new reply method as follows if
 
 						postReply(im, "Hello World!", false);
 
+As mentioned above, this function is equivalent to a newer method in the 'bot' process:
+						bot.sendReply(im, replytext, false)
+
 # Complete example
 	package irtrusbot.plugin.helloworld;
 	import irtrusbot.*;
@@ -120,7 +126,7 @@ Inside the case mentioned earlier, we can use our new reply method as follows if
 					if(event.direction==IrcDirection.SENDING) break;//ignore outgoing messages.
 					IrcMessage im = event.message;//gives the to, from, text part
 					if(im.text.startsWith("~helloworld")){//check if post was a command
-						postReply(im, "Hello World!", false);
+						postReply(im, "Hello World!", false);//or use bot.sendReply(im, "Hello World!", false)
 					}
 					break;
 				}
