@@ -112,7 +112,9 @@ Inside the case mentioned earlier, we can use our new reply method as follows if
 		public IrcEventAction handleEvent(IrcEvent event){//handle an event notification from the bot and tell the bot what to do with it.
 			switch(event.type){
 				case BOT_START://any startup routines needed
+				break;
 				case BOT_STOP://any shutdown routines needed.
+				break;
 				case CHAT://PRIVMSG's being received or sent (channel and private messages)
 				{
 					if(event.direction==IrcDirection.SENDING) break;//ignore outgoing messages.
@@ -120,6 +122,7 @@ Inside the case mentioned earlier, we can use our new reply method as follows if
 					if(im.text.startsWith("~helloworld")){//check if post was a command
 						postReply(im, "Hello World!", false);
 					}
+					break;
 				}
 			}
 			return IrcEventAction.CONTINUE;//don't block this event from being sent to other plugins.
