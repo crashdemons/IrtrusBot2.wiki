@@ -1,5 +1,7 @@
 On this page we will discuss how to automatically respond to incoming chat messages (PRIVMSGs) in a plugin.
 
+
+
 # The basics
 Using the directions in previous guide pages you should have a plugin skeleton which is a java application with your main class appearing like the following, and you should also have IrtrusBot.jar added as a library/dependency.
 
