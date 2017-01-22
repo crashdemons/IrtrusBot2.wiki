@@ -46,4 +46,5 @@ If you pick a high priority level like FILTER, you can use Event Actions togethe
  * You handle an Event
  * You post a modified copy of the Event with event.priority_min=DEFAULT
  * You return CANCEL_EVENT
+
 Using this, plugins of the lower priority categories only receive your modified event and not the original.
