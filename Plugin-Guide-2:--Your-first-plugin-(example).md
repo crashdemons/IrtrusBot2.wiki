@@ -102,6 +102,7 @@ Inside the case mentioned earlier, we can use our new reply method as follows if
 						postReply(im, "Hello World!", false);
 
 As mentioned above, this function is equivalent to a newer method in the 'bot' process:
+
 						bot.sendReply(im, replytext, false)
 
 # Complete example
